@@ -58,7 +58,7 @@ Developed a two-player Tic-Tac-Toe game entirely in MySQL to explore the capabil
 
 ---
 
-### Smoking Regression Analysis (BRFSS 2015 – Louisiana)
+### [Smoking Regression Analysis (BRFSS 2015 – Louisiana)](Smoking-Regression-Analysis/)
 
 **Stata | Econometrics | Regression Analysis | Hypothesis Testing**
 
@@ -69,7 +69,7 @@ Analyzed 2015 Behavioral Risk Factor Surveillance System (BRFSS) data for Louisi
 - Identified negative associations between smoking and being female, being married, and binge drinking.
 - Conducted Breusch-Pagan and White tests to assess heteroskedasticity and explored alternative model specifications.
 
-**[View Stata Code](smoking_regression_analysis.do)**
+**[View Project and Stata Code](Smoking-Regression-Analysis/)**
 
 ---
 
