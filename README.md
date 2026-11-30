@@ -1,5 +1,5 @@
 
-## 👋 Hi, I'm Sarah!
+## Hi, I'm Sarah!
 
 I'm a data enthusiast with a background in Neuroscience and Economics and a certificate in Data Analytics Fundamentals from City College of San Francisco. I enjoy using data to explore human behavior, uncover patterns, and turn complex information into meaningful insights.
 
@@ -9,24 +9,24 @@ Whether I'm analyzing student experiences using national survey data or designin
 
 ---
 
-## 🧠 Background Snapshot
+## Background Snapshot
 
-- 🎓 **Education:** B.S. in Neuroscience & Economics, Tulane University
-- 📊 **Certificate:** Data Analytics Fundamentals, City College of San Francisco (Dec 2024)
-- 💻 **Teaching Assistant:** SQL Databases, MySQL Programming, Data Visualization, and Foundations of Data Science
-- 🔬 **Professional experience:** Preschool education, neuroscience research, and investment research
-- 🧰 **Technical skills:** Python, SQL, Tableau, Stata, Java, C++
-- 📈 **Analytical skills:** Data cleaning, exploratory analysis, data visualization, statistical hypothesis testing, and database design
+- **Education:** B.S. in Neuroscience & Economics, Tulane University
+- **Certificate:** Data Analytics Fundamentals, City College of San Francisco (Dec 2024)
+- **Teaching Assistant:** SQL Databases, MySQL Programming, Data Visualization, and Foundations of Data Science
+- **Professional experience:** Preschool education, neuroscience research, and investment research
+- **Technical skills:** Python, SQL, Tableau, Stata, Java, C++
+- **Analytical skills:** Data cleaning, exploratory analysis, data visualization, statistical hypothesis testing, and database design
 
 ---
 
-## 📁 What You'll Find in This Repository
+## What You'll Find in This Repository
 
 This GitHub serves as a hub to showcase my projects, track my learning, and share examples of how I apply data tools to real-world questions. Projects range from classroom-inspired work to independent explorations.
 
 ---
 
-## 📊 Featured Projects
+## Featured Projects
 
 ### [School Experiences and Student Mental Health](School-Experiences-and-Mental-Health/)
 
@@ -43,22 +43,33 @@ Analyzed CDC 2025 National Youth Risk Behavior Survey data to explore relationsh
 
 ---
 
-# Stata
+### [Tic-Tac-Toe in MySQL](MySQL-Tic-Tac-Toe/)
 
-## Smoking Regression Analysis (BRFSS 2015 - Louisiana)
+**MySQL | Stored Procedures | Database Design | Procedural SQL**
 
-This project uses Behavioral Risk Factor Surveillance System (BRFSS) 2015 data for Louisiana to explore correlations between smoking and variables such as sex, marital status, and binge drinking behavior.
+Developed a two-player Tic-Tac-Toe game entirely in MySQL to explore the capabilities of SQL beyond traditional data retrieval and analysis.
 
-## Tools
-- Stata for variable generation, regression analysis, and heteroskedasticity tests
+- Designed a database table to represent and manage the game board.
+- Implemented stored procedures, conditional logic, and session variables to manage player turns, detect wins and ties, and reset the board.
+- Incorporated input validation and custom exception handling to prevent invalid moves.
+- Developed test cases covering invalid inputs, occupied cells, player turn violations, and game outcomes.
 
-## Key Findings
-- Women are ~2.9% less likely to smoke than men.
-- Married individuals are ~4.6% less likely to smoke than those never married.
-- Binge drinkers show a slight negative correlation with smoking (~1.76%).
+**[View Project and SQL Code](MySQL-Tic-Tac-Toe/)**
 
-Both Breusch-Pagan and White tests indicate evidence of heteroskedasticity in initial models, which was reduced in models replacing `sex` with `pregnant`.
+---
 
-## File
-- `smoking_regression_analysis.do`: Full Stata script including regression modeling and interpretation.
+### Smoking Regression Analysis (BRFSS 2015 – Louisiana)
+
+**Stata | Econometrics | Regression Analysis | Hypothesis Testing**
+
+Analyzed 2015 Behavioral Risk Factor Surveillance System (BRFSS) data for Louisiana to examine associations between smoking behavior and demographic and behavioral characteristics.
+
+- Generated variables and developed regression models using Stata.
+- Examined relationships between smoking, sex, marital status, and binge drinking behavior.
+- Identified negative associations between smoking and being female, being married, and binge drinking.
+- Conducted Breusch-Pagan and White tests to assess heteroskedasticity and explored alternative model specifications.
+
+**[View Stata Code](smoking_regression_analysis.do)**
+
+---
 
