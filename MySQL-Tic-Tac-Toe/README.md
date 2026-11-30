@@ -37,7 +37,7 @@ A two-player Tic-Tac-Toe game implemented entirely in MySQL. This project explor
    CALL reset_tic_tac_toe();
    ```
 
-## Future Improvements
+## Planned Enhancements
 - Refine game-ending logic and edge-case handling
 - Strengthen database constraints and input validation
 - Separate game implementation from test cases
